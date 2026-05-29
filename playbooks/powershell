@@ -1,0 +1,32 @@
+playbooks\powershell\powershell_playbook.md
+# Suspicious PowerShell Playbook
+
+## Objective
+
+Investigate potentially malicious PowerShell activity.
+
+## Initial Validation
+
+* User account
+* Command executed
+* Parent process
+
+## Investigation
+
+1. Review command line
+2. Decode Base64 content
+3. Check network activity
+4. Search threat intelligence
+5. Review persistence mechanisms
+
+## Escalation Criteria
+
+* Download cradles
+* Credential theft activity
+* Remote code execution
+
+## Recommended Actions
+
+* Isolate endpoint
+* Collect evidence
+* Escalate incident

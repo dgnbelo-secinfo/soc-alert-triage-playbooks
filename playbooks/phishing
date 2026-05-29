@@ -1,0 +1,34 @@
+playbooks\phishing\phishing_playbook.md
+# Phishing Alert Triage Playbook
+
+## Objective
+
+Investigate suspicious emails and phishing attempts.
+
+## Initial Validation
+
+* Review sender address
+* Verify SPF, DKIM and DMARC
+* Extract URLs and attachments
+* Identify impacted users
+
+## Investigation
+
+1. Review email headers
+2. Extract IOCs
+3. Search threat intelligence feeds
+4. Identify additional recipients
+5. Assess user interaction
+
+## Escalation Criteria
+
+* Credential harvesting detected
+* Malware attachment identified
+* Multiple users targeted
+
+## Recommended Actions
+
+* Remove emails
+* Block sender
+* Reset credentials
+* Notify affected users

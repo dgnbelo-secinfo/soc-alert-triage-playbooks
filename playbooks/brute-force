@@ -1,0 +1,31 @@
+playbooks\brute-force\brute_force_playbook.md
+# Brute Force Alert Triage Playbook
+
+## Objective
+
+Investigate repeated authentication failures.
+
+## Initial Validation
+
+* Source IP
+* Target account
+* Number of failures
+
+## Investigation
+
+1. Review authentication logs
+2. Validate source reputation
+3. Check successful logons
+4. Identify targeted accounts
+
+## Escalation Criteria
+
+* More than 50 failures
+* Successful authentication after failures
+* Multiple accounts targeted
+
+## Recommended Actions
+
+* Block source IP
+* Reset passwords
+* Notify stakeholders

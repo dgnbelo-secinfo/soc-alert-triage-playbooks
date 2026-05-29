@@ -1,0 +1,32 @@
+playbooks\suspicious-login\suspicious_login_playbook.md
+# Suspicious Login Playbook
+
+## Objective
+
+Investigate potentially unauthorized access.
+
+## Initial Validation
+
+* User account
+* Source location
+* Device information
+* MFA status
+
+## Investigation
+
+1. Review authentication logs
+2. Validate geolocation
+3. Compare historical behavior
+4. Verify user activity
+
+## Escalation Criteria
+
+* Impossible travel
+* MFA bypass
+* Unauthorized activity
+
+## Recommended Actions
+
+* Force password reset
+* Revoke sessions
+* Notify user
